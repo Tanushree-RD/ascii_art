@@ -8,7 +8,13 @@ Convert images and webcam feed into ASCII art using Python.
 - Adjustable width and density
 - Simple terminal based output
 
-## Installation
+## Requirements
+- Python 3.x
+- opencv-python
+- pillow
+- numpy
+
+Install them using:
 
 ```bash
 pip install -r requirements.txt
