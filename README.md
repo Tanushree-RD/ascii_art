@@ -14,7 +14,21 @@ Convert images and webcam feed into ASCII art using Python.
 - pillow
 - numpy
 
-Install them using:
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Tanushree-RD/ascii_art.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd ascii_art
+```
+
+3. Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -22,19 +36,20 @@ pip install -r requirements.txt
 
 ## Usage
 
-Run image ASCII:
+### Convert an image to ASCII
 
 ```bash
 python image_ascii.py
 ```
 
-Run webcam ASCII:
+### Run real-time webcam ASCII
 
 ```bash
 python webcam_ascii.py
 ```
 
-Press **Ctrl + C** to exit webcam.
+Press `Ctrl + C` to exit the webcam stream.
+
 
 ## Sample Output
 
